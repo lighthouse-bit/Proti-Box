@@ -41,7 +41,7 @@ const AboutPage = () => {
           <motion.div className="md:w-1/2" {...fadeInAnimation} transition={{ duration: 0.7, delay: 0.2 }}>
             <h2 className="text-3xl font-bold mb-4">Our Mission</h2>
             <p className="text-lg mb-4">
-              Our mission is to empower communities and revolutionize farming by making sustainable agriculture accessible, efficient, and profitable for everyone. We believe in a world where technology and nature work in harmony.
+              Our mission is to empower fish farmers with smart, affordable, and sustainable technology that improves productivity, reduces losses, protects aquatic ecosystems and yield quality liquid fertilizer for farmers.
             </p>
             <p className="text-lg">
               Through education, innovative tools, and a network of passionate individuals, we are sowing the seeds for a healthier planet and a more resilient food system for generations to come.
@@ -60,6 +60,15 @@ const AboutPage = () => {
             </p>
             <p>
               Our journey began in a small garage, tinkering with hydroponic systems and soil sensors. It was fueled by countless hours of research and a powerful belief that technology could unlock a new era of farming—one that is kinder to the earth and more productive for its people. Today, Proty Box has grown, but our core passion remains the same: to cultivate a better future, one plant at a time.
+              What Makes Us Different
+
+              Locally relevant solutions designed for African farmers
+
+              Integration of IoT, AI, and renewable energy concepts
+
+              Strong focus on community impact and scalability
+
+              Quality liquid fertilizers for farmers
             </p>
           </div>
         </motion.div>

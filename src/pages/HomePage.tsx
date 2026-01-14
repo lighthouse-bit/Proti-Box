@@ -55,8 +55,9 @@ const HomePage = () => {
         >
           {/* ... Hero content (no changes) ... */}
           <motion.div className="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
-            <motion.h1 variants={heroItemVariants} className="text-4xl md:text-6xl font-bold text-brand-text mb-4">Cultivating the Future</motion.h1>
-            <motion.p variants={heroItemVariants} className="text-lg text-gray-600 mb-8">Proty Box is pioneering the path for sustainable agriculture through innovative technology and community-driven solutions.</motion.p>
+            <motion.h1 variants={heroItemVariants} className="text-4xl md:text-6xl font-bold text-brand-text mb-4">Smart, Sustainable Aquaculture for the Future</motion.h1>
+            <motion.p variants={heroItemVariants} className="text-lg text-gray-600 mb-8">Revolutionizing fish farming with AI-powered monitoring, eco-friendly design, and data-driven solutions that increase yield and protect the environment.
+            </motion.p>
             <motion.button variants={heroItemVariants} className="bg-brand-primary text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-brand-secondary hover:shadow-xl transition-all duration-300 transform hover:scale-105">Learn More</motion.button>
           </motion.div>
           <motion.div className="md:w-1/2" initial={{ x: 100, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ duration: 0.8, delay: 0.5 }}>
@@ -70,9 +71,10 @@ const HomePage = () => {
           <div className="container mx-auto px-4 text-center">
             <motion.h2 className="text-3xl md:text-4xl font-bold text-brand-text mb-12" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.5 }} transition={{ duration: 0.6 }}>Our Core Principles</motion.h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.2 }}><FaLeaf className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Soil Health</h3><p className="text-gray-600">We believe healthy soil is the foundation of a healthy planet, focusing on organic matter and biodiversity.</p></motion.div>
-              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.4 }}><FaWater className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Water Conservation</h3><p className="text-gray-600">Utilizing smart irrigation and water-efficient techniques to preserve our most precious resource.</p></motion.div>
-              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.6 }}><FaSun className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Clean Energy</h3><p className="text-gray-600">Powering our operations with renewable energy sources to minimize our carbon footprint.</p></motion.div>
+              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.2 }}><FaLeaf className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Eco-Friendly Design</h3><p className="text-gray-600">Low water waste, energy-efficient systems</p></motion.div>
+              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.4 }}><FaWater className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Real-Time Monitoring</h3><p className="text-gray-600">Track water quality anytime, anywhere</p></motion.div>
+              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.6 }}><FaSun className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">AI-Powered Insights</h3><p className="text-gray-600">Predict risks before they become losses</p></motion.div>
+              <motion.div className="flex flex-col items-center" initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.6 }}><FaSun className="text-5xl text-brand-primary mb-4" /><h3 className="text-2xl font-bold text-brand-text mb-2">Mobile App Integration</h3><p className="text-gray-600"> Simple dashboard for farmers</p></motion.div>
             </div>
           </div>
         </section>

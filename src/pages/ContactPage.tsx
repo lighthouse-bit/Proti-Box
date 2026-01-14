@@ -51,7 +51,7 @@ const ContactPage = () => {
       >
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl font-bold text-brand-primary">Contact Us</h1>
-          <p className="text-lg text-gray-600 mt-2">Have a question or want to collaborate? We'd love to hear from you.</p>
+          <p className="text-lg text-gray-600 mt-2">We’d love to hear from you — whether you’re a fish farmer, investor, partner, or supporter.</p>
         </div>
       </motion.header>
 
@@ -69,11 +69,11 @@ const ContactPage = () => {
               </a>
               <a href="tel:+1234567890" className="flex items-center group">
                 <FaPhone className="text-xl text-brand-primary mr-3" />
-                <span className="group-hover:text-brand-primary transition-colors">+1 (234) 567-890</span>
+                <span className="group-hover:text-brand-primary transition-colors"> +234 8164180350</span>
               </a>
               <div className="flex items-start">
                 <FaMapMarkerAlt className="text-xl text-brand-primary mr-3 mt-1" />
-                <span>123 Green Way, Eco City, 12345<br />Planet Earth</span>
+                <span>Park view Avenue, Eco City, Plateau State <br />Nigeria</span>
               </div>
             </div>
           </motion.div>
