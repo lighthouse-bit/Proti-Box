@@ -19,13 +19,12 @@ const Navbar = () => {
     setIsOpen(false);
   }, [location]);
 
-  // Framer Motion variants for the mobile menu animation
+    // Framer Motion variants for the mobile menu animation
   const menuVariants = {
     hidden: { x: '100%' },
     visible: { x: 0, transition: { type: 'tween', duration: 0.3 } },
     exit: { x: '100%', transition: { type: 'tween', duration: 0.3 } },
-  };
-
+  } as const; 
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Our Products", path: "/products" },
