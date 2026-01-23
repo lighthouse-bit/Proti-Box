@@ -7,10 +7,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-background': '#F9FFF6',   // Light green-white
-        'brand-text': '#223D30',         // Dark, desaturated green
-        'brand-primary': '#5EAD61',      // Vibrant, hopeful green
-        'brand-secondary': '#F2C46D',   // Warm, sunny yellow for buttons
+        // === REPLACE THIS ===
+        'brand-background': '#F4F9FF',   // Very light blue
+        'brand-text': '#1A2A45',         // Dark slate blue
+        'brand-primary': '#3B82F6',      // Vibrant blue
+        'brand-secondary': '#2563EB',   // Darker blue for hover
+        // ====================
       }
     },
   },
