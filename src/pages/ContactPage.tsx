@@ -1,4 +1,4 @@
-import { useState, FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import { motion } from 'framer-motion';
 import AnimatedPage from '../components/AnimatePage'
 import { FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';

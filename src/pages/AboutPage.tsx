@@ -25,7 +25,7 @@ const AboutPage = () => {
         transition={{ duration: 0.5 }}
       >
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold text-brand-primary">About Proty Box</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-brand-primary">About Proti-box</h1>
           <p className="text-lg text-gray-600 mt-2">Our journey, our mission, and our commitment to a sustainable future.</p>
         </div>
       </motion.header>
